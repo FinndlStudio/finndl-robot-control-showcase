@@ -2,17 +2,17 @@
 
 [English showcase](README.md) · [한국어 쇼케이스](README.ko.md)
 
-FinndlStudio created these demonstration cues for offline rehearsal. The cover uses the application's robot renderer with a custom backdrop and lettering. The screenshots and recordings show the desktop application. *Night Call* uses an original sequence of synthesized chirps.
+FinndlStudio created these demonstration cues for offline rehearsal. The cover uses the application's robot renderer with a custom backdrop and lettering. The screenshots and recordings show the desktop application. We automated pointer gestures in the editors and stepped through some previews frame by frame. The recordings use sample cues without connected robots. *Night Call* uses an original sequence of synthesized chirps.
 
 ## MicroDuck
 
 **3D models © [Pollen Robotics](https://github.com/pollen-robotics/microduck_rl)** · [Original STL files](https://github.com/pollen-robotics/microduck_rl/tree/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf/src/mjlab_microduck/robot/microduck/assets) · [Model license notice](https://github.com/pollen-robotics/microduck_rl/blob/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf/LICENSE-MODELS.md)
 
-FinndlStudio converted and simplified the meshes, rebuilt parts of the head, beak, shell and wings, adjusted the lower beak at the hinge, and added materials, lighting and animation. The [joint assembly](https://github.com/pollen-robotics/microduck_rl/blob/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf/src/mjlab_microduck/robot/microduck/robot_walk.xml) informed the pose of the model.
+FinndlStudio converted and simplified 39 original Pollen STL meshes for interactive rendering. The app places the parts in 67 locations using the manufacturer’s [joint assembly](https://github.com/pollen-robotics/microduck_rl/blob/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf/src/mjlab_microduck/robot/microduck/robot_walk.xml). The head, beak and wings retain their original geometry apart from mesh simplification. We added materials, lighting and animation. The display stops the rigid lower jaw at contact when the controller requests a tighter grip.
 
 The MicroDuck model adaptations and all media on this page that show them, including the cover, stills, animated previews and videos, are licensed under [Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/). Please credit Pollen Robotics for the originals and FinndlStudio for the adaptations, link the license, indicate changes and share adaptations under the same terms for noncommercial use.
 
-마이크로덕 원본 모델의 저작권은 Pollen Robotics에 있습니다. FinndlStudio가 메시를 변환하고 일부 외장과 부리, 관절 표현을 수정했습니다. 이 모델이 담긴 표지, 화면 캡처, 움직이는 미리보기와 영상에는 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko)이 적용됩니다.
+마이크로덕 원본 모델의 저작권은 Pollen Robotics에 있습니다. FinndlStudio가 원본 STL 39개를 실시간 표시용으로 경량화하고 제조사 조립 명세에 따라 67곳에 배치했습니다. 재질과 조명, 애니메이션을 적용했으며, 물체를 잡기 위해 부리를 더 조이는 구간은 화면에서만 두 면이 닿는 위치까지 표시합니다. 이 모델이 담긴 표지, 화면 캡처, 움직이는 미리보기와 영상에는 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko)이 적용됩니다.
 
 ## Beni
 
