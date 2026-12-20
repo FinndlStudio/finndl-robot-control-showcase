@@ -10,15 +10,15 @@ At 0:10 the path changes, at 0:26 the eye cue moves, at 0:44 the beak follows th
 
 | Play | Watch for | File |
 | --- | --- | --- |
-| [The Arrival](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/the-arrival.mp4) | A 34 cm approach and a reply | [0:06](assets/the-arrival.mp4) |
-| [Entrance Arc](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/entrance-arc.mp4) | Control handles and acceleration | [0:18](assets/entrance-arc.mp4) |
+| [The Arrival](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/the-arrival.mp4) | Beni rolls 34 cm and gets a reply | [0:06](assets/the-arrival.mp4) |
+| [Entrance Arc](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/entrance-arc.mp4) | Shape the path and the pace | [0:18](assets/entrance-arc.mp4) |
 | [A Look Up](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/beni-motion.mp4) | Tilt, eye colours and cycle time | [0:17](assets/beni-motion.mp4) |
 | [On the Beat](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/timeline.mp4) | Move, snap, trim and scrub | [0:18](assets/timeline.mp4) |
-| [From Sound](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/beak-auto.mp4) | Generate and audition a beak curve | [0:16](assets/beak-auto.mp4) |
+| [From Sound](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/beak-auto.mp4) | Turn sound into beak motion | [0:16](assets/beak-auto.mp4) |
 | [Night Call](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/night-call.mp4) | The same sound, timed by hand | [0:08](assets/night-call.mp4) |
 | [First Light](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/first-light.mp4) | One passage, three views | [0:18](assets/first-light.mp4) |
 | [In the Round](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/in-the-round.mp4) | Beni from all sides | [0:12](assets/in-the-round.mp4) |
-| [The Handoff](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/call.mp4) | Two robots and the next manual GO | [0:14](assets/call.mp4) |
+| [The Handoff](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/call.mp4) | Two cues and the next GO | [0:14](assets/call.mp4) |
 
 *From Sound* and *Night Call* include the original synthesized calls. The other shorts are silent. Click a film title to play it or use the file link to open the MP4 on GitHub.
 

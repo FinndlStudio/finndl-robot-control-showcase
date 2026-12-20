@@ -10,15 +10,15 @@
 
 | 영상 재생 | 살펴볼 장면 | 파일 |
 | --- | --- | --- |
-| [다가가기](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/the-arrival.mp4) | 34cm 다가오는 베니와 마이크로덕의 화답 | [0:06](assets/the-arrival.mp4) |
+| [다가가기](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/the-arrival.mp4) | 34cm 전진과 화답 | [0:06](assets/the-arrival.mp4) |
 | [곡선 입장](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/entrance-arc.mp4) | 조절점과 가속 곡선 | [0:18](assets/entrance-arc.mp4) |
-| [고개 들기](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/beni-motion.mp4) | 고개 각도와 눈 색상, 변화 주기 | [0:17](assets/beni-motion.mp4) |
-| [박자 맞춤](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/timeline.mp4) | 클립 이동, 맞춤, 길이 조절, 구간 탐색 | [0:18](assets/timeline.mp4) |
-| [부리 초안](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/beak-auto.mp4) | 파형으로 부리 동작을 만들고 미리 듣기 | [0:16](assets/beak-auto.mp4) |
-| [밤의 부름](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/night-call.mp4) | 같은 소리에 손으로 맞춘 부리 곡선 | [0:08](assets/night-call.mp4) |
-| [첫 불빛](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/first-light.mp4) | 같은 장면을 보는 세 가지 시점 | [0:18](assets/first-light.mp4) |
-| [한 바퀴](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/in-the-round.mp4) | 여러 방향에서 살펴보는 베니 | [0:12](assets/in-the-round.mp4) |
-| [다음 큐](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/call.mp4) | 두 로봇이 겹치는 구간과 다음 수동 GO | [0:14](assets/call.mp4) |
+| [고개 들기](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/beni-motion.mp4) | 고개와 눈빛의 변화 | [0:17](assets/beni-motion.mp4) |
+| [박자 맞춤](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/timeline.mp4) | 클립을 옮기고 자르기 | [0:18](assets/timeline.mp4) |
+| [부리 초안](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/beak-auto.mp4) | 울음에 맞춘 부리 곡선 | [0:16](assets/beak-auto.mp4) |
+| [밤의 부름](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/night-call.mp4) | 직접 찍은 키프레임 | [0:08](assets/night-call.mp4) |
+| [첫 불빛](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/first-light.mp4) | 세 시점에서 본 장면 | [0:18](assets/first-light.mp4) |
+| [한 바퀴](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/in-the-round.mp4) | 베니의 어깨와 관절 | [0:12](assets/in-the-round.mp4) |
+| [다음 큐](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/call.mp4) | 두 큐의 겹침과 수동 GO | [0:14](assets/call.mp4) |
 
 제목을 누르면 영상이 재생되고, 파일 링크를 누르면 GitHub의 MP4 파일이 열립니다. 짧은 영상은 영문 앱 화면입니다. *부리 초안*와 *밤의 부름*에는 직접 합성한 울음소리가 들어 있습니다. 나머지 7편은 무음입니다.
 
