@@ -2,7 +2,15 @@
 
 [English showcase](README.md) · [한국어 쇼케이스](README.ko.md)
 
-FinndlStudio created these demonstration cues for offline rehearsal. The cover uses the application's robot renderer with a custom backdrop and lettering. The screenshots and recordings show the desktop application. We automated pointer gestures in the editors and stepped through some previews frame by frame. The recordings use sample cues without connected robots. *Night Call* uses an original sequence of synthesized chirps.
+## Film and capture notes
+
+FinndlStudio created the demo cues, original synthesized calls and instrumental score. The English and Korean editions of the 72-second film use the same music. The passage at 0:44 uses the hand-keyed *Night Call* take. *From Sound* demonstrates a separate generated curve. The excerpts are different rehearsal exercises.
+
+The cover pairs the app’s 3D renderer with a custom backdrop, title and an actual timeline capture. Stills and recordings come from the Qt desktop application. We automated pointer gestures, stepped through some previews frame by frame, cropped selected views, and added titles and sound in the edit. The comparison graphic pairs two timelines at the same scale with their planned start times. The Pilot panel was opened in a disconnected UI test. No robot was connected for the recordings.
+
+편집 예제와 울음소리, 소개 영상의 연주곡은 FinndlStudio가 제작했습니다. 44초부터 들리는 소리는 직접 점을 찍어 편집한 ‘밤의 부름’입니다. 파형으로 생성한 버전은 별도 시연입니다. 표지는 앱의 3D 렌더링과 실제 타임라인에 배경과 제목을 더했습니다. Qt 화면에서 일부 조작을 자동화하고 일부 미리보기는 프레임 단위로 촬영했습니다. 편집 과정에서 화면 확대, 자막과 음향을 적용했습니다. 실물 기체를 연결한 장면은 없습니다.
+
+[Film index](REHEARSAL.md) · [시연 영상 목록](REHEARSAL.ko.md)
 
 ## MicroDuck
 

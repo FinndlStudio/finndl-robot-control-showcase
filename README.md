@@ -1,194 +1,97 @@
-<p align="center"><img width="100%" src="assets/robotics-facility.png" alt="FINNDL Robotics Facility — Beni and MicroDuck under stage lights"></p>
+[한국어](README.ko.md) · [Timing](#on-the-mark) · [Rehearsal](#in-rehearsal) · [All films](REHEARSAL.md)
 
-<p align="center"><a href="README.ko.md">한국어</a> · <a href="#cue-editor">Cue editor</a> · <a href="#show-mode">Show mode</a> · <a href="#3d-audition">3D Audition</a></p>
+[![FINNDL Robotics Facility. Beni and MicroDuck above the five-track editor. Play the 72-second film.](assets/en/cover.png)](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/reel-en.mp4)
 
-**FINNDL Robotics Facility** is a desktop cue editor for live theatre and interactive media art. Beni rounds a corner, lifts its head and changes the colour of its eyes. MicroDuck answers with a call. Here’s how to build that exchange, from the first mark on the floor to the operator’s GO.
+**FINNDL Robotics Facility** is a desktop cue editor for live robot performance. Draw a path across a stage, time a gesture to a sound and rehearse two robots together before calling GO.
 
-These eight films show editing and offline rehearsal in the development build. **Tap a moving preview to play the full film.**
+**[▶ Watch the film · 1:12](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/reel-en.mp4)**　[MP4](assets/reel-en.mp4) · Sound on for the hand-keyed *Night Call* at 0:44. The footage shows offline rehearsal in the app.
 
-## Cue editor
+## On the mark
 
-The **action list** sets the running order. Assign one robot to each action, then arrange that robot’s motions on the **timeline** below. The **stage plan** and **inspector** on the right show where the robot will be and the settings for the selected motion.
+*“Give Beni five more seconds to cross. Keep the nod on the beat and the light on the same mark.”*
 
-[![The main editor with five actions, a stage plan and five tracks for MicroDuck’s Night call. The audio clip is selected.](assets/cue-sheet.png)](assets/cue-sheet.png)
+Set the head tilt to start **2 seconds** into the action. Set the eye colour change **2.50 metres along the route**. Lengthen the move from 10 to 15 seconds. The editor shifts the light by 3.01 seconds. The tilt stays put.
 
-### 01　Shape the route and the pace
+[![Two timelines on the same 15-second scale. The green tilt stays at 2 seconds. The amber eye cue moves from 5.98 to 8.99 seconds.](assets/en/mark.png)](assets/en/mark.png)
 
-**Give Beni a wider entrance.** The first leg runs straight to a waypoint. Drag the handle at the far end of the curve and the path grows from **4.15 m to 4.41 m**. Both end marks stay put.
+Compare the original editor views at [10 s](assets/en/fixed-axis-10.png) and [15 s](assets/en/fixed-axis-15.png). Both use the same 4.15 m curve. These are planned times. On the floor, Beni’s progress is estimated from telemetry.
+
+## Building the exchange
+
+Beni crosses the stage looking towards a fixed point. MicroDuck turns at the sound of a call. **One action belongs to one robot.** Two actions can run together.
+
+[![Cue 02 selected in the action list above five tracks. The floor plan and sound controls are on the right.](assets/en/cue-sheet.png)](assets/en/cue-sheet.png)
+
+### Beni’s entrance
+Pull the curve out to leave more room for a prop. In this variation the path grows from 4.15 to 4.41 m. Both ends stay fixed. Reshape the acceleration to fit the new path into eight seconds.
 
 <p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/entrance-arc.mp4">
+  <a href="https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/entrance-arc.mp4">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/entrance-arc.png">
-      <img width="100%" src="assets/entrance-arc.webp" alt="The operator bends Beni’s path, adjusts the acceleration graph and previews the entrance on the floor plan">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/path.jpg">
+      <img width="100%" src="assets/path.webp" alt="Beni’s route bends as the operator moves a control handle. The start and end marks stay still.">
     </picture>
   </a>
 </p>
 
-**[▶ Edit the route · 18 s][entrance-arc]** · [Speed curve](assets/acceleration.png) · [Stage preview](assets/entrance-arc.png) · [MP4](assets/entrance-arc.mp4)
+**[▶ Shape the route · 18 s](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/entrance-arc.mp4)**　[Speed curve](assets/en/acceleration-dialog.png)　[Set the gaze](assets/en/beni-gaze.png)
 
-The entrance still takes eight seconds. At **0:04** the operator moves a point on the speed curve to change where Beni eases into the turn. At **0:09** the preview shows where each head movement and crouch falls along the route.
-
-### 02　Layer motion, light and sound
-
-**A second and a half into the entrance, Beni looks up and its eyes change colour.** Add a Tilt, raise the target from 8° to 16° and stretch the movement from one second to 2.5 seconds. Start an Eye LED Pattern on the same beat and cycle both eyes through the palette once every two seconds.
+### A change of expression
+Beni looks up 16° while both eyes cycle through the colours. The tilt takes 2.5 seconds. The light carries on for another 1.5 seconds. Adjust either clip without touching the route.
 
 <p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/beni-motion.mp4">
+  <a href="https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/beni-motion.mp4">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/color-cycle.png">
-      <img width="100%" src="assets/beni-motion.webp" alt="The operator sets the angle and duration of a head tilt, then adds a colour cycle on a separate eye LED track">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/lights.jpg">
+      <img width="100%" src="assets/lights.webp" alt="Beni tilts its head and changes eye colour in 3D Audition. Play the clip to see the editing controls.">
     </picture>
   </a>
 </p>
 
-**[▶ Edit motions · 17 s][beni-motion]** · [Eye controls](assets/color-cycle.png) · [Finished tracks](assets/motion-complete.png) · [MP4](assets/beni-motion.mp4)
+**[▶ Edit tilt and light · 17 s](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/beni-motion.mp4)**　[Eye palette](assets/en/color-cycle.png)　[Finished tracks](assets/motion-complete.png)
 
-Each clip opens its own tools. Preview a sequence of colours, change the brightness or work on one eye at a time. For a sound, trim to the phrase on the waveform, set the playback speed, choose whether to preserve pitch and adjust the fades and volume.
-
-<p align="center"><a href="assets/led-editor.png"><img width="46%" src="assets/led-editor.png" alt="LED editor with both eyes selected and six colours in sequence"></a> <a href="assets/audio-editor.png"><img width="49%" src="assets/audio-editor.png" alt="Night call audio editor with waveform trim handles, pitch lock, fades and volume"></a></p>
-
-### 03　Find the beat on the timeline
-
-**Finish the head turn on a particular chirp.** Action 02 has five tracks for sound, beak, tilt, pan and head roll. Use the peaks in the purple waveform to time the green motion clips.
+### MicroDuck’s reply
+Slide the head roll to the start of the turn. Then drag the end of the pan clip. It snaps to the playhead at **4.27 s**, on a chirp. The purple waveform stays in place.
 
 <p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/timeline.mp4">
+  <a href="https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/timeline.mp4">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/timeline-trim.png">
-      <img width="100%" src="assets/timeline.webp" alt="Head roll snaps to the start of Pan, then the end of Pan snaps to the playhead before the operator scrubs and zooms in">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/trim.jpg">
+      <img width="100%" src="assets/trim.webp" alt="The end of the selected pan clip snaps to the 4.27-second playhead below the waveform.">
     </picture>
   </a>
 </p>
 
-**[▶ Edit the timeline · 17 s][timeline]** · [Trim at 4.27 s](assets/timeline-trim.png) · [MP4](assets/timeline.mp4)
+**[▶ Edit the timeline · 18 s](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/timeline.mp4)**　[Inspect the cut](assets/en/trim-pointer.png)　[Audio editor](assets/en/audio-editor.png)
 
-- **Move** the whole Head roll clip from 2.50 s to **1.00 s**. It snaps to the start of Pan.
-- **Trim** the right edge of Pan to the playhead at **4.27 s**. The head turn now lasts **3.27 s**.
-- **Scrub and zoom** to check the new timing against the sound and beak tracks. Both keep their original positions.
+### Thirteen chirps in eight seconds
 
-## Show mode
+Use the peaks of the recording to draft a beak curve. Keep the points you like, then adjust a single syllable by hand. The green line below is the opening of the beak.
 
-**How far will one GO take the scene?** Switch from editing to the running order to see which actions are playing and which one needs the next GO. In this rehearsal Beni and MicroDuck share the stage for six seconds, each with its own action.
+[![Night Call. The peaks of the editable green curve follow the thirteen sounds in the purple waveform.](assets/en/wave.png)](assets/en/beak-auto.png)
 
-<p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/call.mp4">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/call.png">
-      <img width="100%" src="assets/call.webp" alt="The timing preview shows two progress bars running together for six seconds, then action 03 taking over. The next manual GO is 04">
-    </picture>
-  </a>
-</p>
+**[▶ Generate a draft · 16 s](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/beak-auto.mp4)**　**[▶ Hear the hand-keyed take · 8 s](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/night-call.mp4)**
 
-**[▶ Preview the sequence · 14 s][call]** · [Standby](assets/show.png) · [Two actions running](assets/call.png) · [MP4](assets/call.mp4)
+## In rehearsal
 
-| Cue | Scene time | Trigger |
-| --- | --- | --- |
-| 01 · Beni | 0–8 s | **Auto-Continue** starts 02 two seconds into the entrance. |
-| 02 · MicroDuck | 2–10 s | **Auto-Follow** starts 03 as soon as the call and movements finish. |
-| 03 · Beni | 10–12.5 s | A short response ends the chain. The operator holds for a **manual GO**. |
-| 04 · MicroDuck | Next GO | The operator takes the cue from the actor. |
+Open **3D Audition** and the main GO becomes AUDITION. Watch the same six seconds from Beni’s side, from MicroDuck’s side, then with both on stage. Fold the always-on-top window to reach the tracks while playback continues.
 
-**Preview Action Sequence** shows when cues overlap and hand off. Open **3D Audition** to see what each robot is doing at that moment.
+[![The two robots face one another in Stage view. Both cues appear in the running list.](assets/en/duo48.png)](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/first-light.mp4)
 
-## 3D Audition
+**[▶ First Light · 18 s](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/first-light.mp4)**　[Over the editor](assets/en/audition-studio.png)　[Folded](assets/en/audition-folded.png)　[Restored](assets/en/audition-restored.png)
 
-**First Light** / Beni dips, looks up and changes the colour of its eyes. MicroDuck tilts its head and answers with a flick of its beak.
+### Where does the next GO fall?
 
-<p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/first-light.mp4">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/3d-audition.png">
-      <img width="100%" src="assets/first-light.webp" alt="Two cues run together in the 3D Audition window, with Beni on the left and MicroDuck on the right">
-    </picture>
-  </a>
-</p>
+In **Show mode**, preview the running order without sending movement commands. Here cue 02 joins 01 after two seconds. For six seconds both timers run. Cue 03 follows 02, then 04 waits for the next manual GO.
 
-**[▶ Play · 18 s][first-light]** · [Stage still](assets/3d-audition.png) · [MicroDuck in profile](assets/microduck-side.png) · [MP4](assets/first-light.mp4)
+[![Show mode timing preview. Cues 01 and 02 are running together. Cue 04 is the next manual GO.](assets/en/overlap.png)](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/call.mp4)
 
-<p align="center"><a href="assets/beni.png"><img width="49%" src="assets/beni.png" alt="Cue 01, First Light — Beni turning its head with violet eye lights"></a> <a href="assets/microduck.png"><img width="49%" src="assets/microduck.png" alt="Cue 02, The Answer — MicroDuck tilting its head with its beak open"></a></p>
-
-The film plays the same six seconds three ways. At **0:00** follow Beni, at **0:06** watch MicroDuck, and at **0:12** see both cues together. Opening 3D Audition changes **GO** to **AUDITION**, so the operator can rehearse the next cue without sending it to a robot.
-
-## MicroDuck
-
-**Night Call** / Thirteen chirps in eight seconds. How wide should the beak open on the quietest one?
-
-<p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/night-call.mp4">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/beak.png">
-      <img width="100%" src="assets/night-call.gif" alt="MicroDuck’s beak opens as the playhead crosses the purple waveform and green motion curve">
-    </picture>
-  </a>
-</p>
-
-**[▶ Play with sound · 8 s][night-call]** · [Beak Editor](assets/beak.png) · [MP4](assets/night-call.mp4)
-
-The purple waveform is the sound. The green line controls the beak. In this take, the operator placed the points by hand. At **4.27 s** the beak opens to **96%**. The editor can also generate a first pass from the waveform and protect hand-placed points.
-
-<p align="center"><a href="assets/microduck-timeline.png"><img width="49%" src="assets/microduck-timeline.png" alt="Night Call in the cue list with five tracks for audio, beak, tilt, pan and head roll"></a> <a href="assets/head-pitch.png"><img width="49%" src="assets/head-pitch.png" alt="MicroDuck head pitch keyframes in the motion editor"></a></p>
-
-[Five-track timeline](assets/microduck-timeline.png) · [Head pitch editor](assets/head-pitch.png)
-
-A small nod can follow the last chirp. Give the tilt its own timing while the audio, beak, pan and head roll keep theirs.
-
-## Beni
-
-**In the Round** / The camera circles Beni as it lowers its body and rises again. Watch the shoulder fold above the wheel, then follow the slim link down to the hub.
-
-<p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/in-the-round.mp4">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/beni-front.png">
-      <img width="100%" src="assets/in-the-round.webp" alt="A full orbit in Beni’s 3D Audition view, showing the articulated legs, wheels and rear battery">
-    </picture>
-  </a>
-</p>
-
-**[▶ Play · 12 s][in-the-round]** · [Front](assets/beni-front.png) · [Side](assets/beni-side.png) · [Rear](assets/beni-rear.png) · [MP4](assets/in-the-round.mp4)
-
-### Where should Beni look?
-
-In the original entrance, before the wider turn, Beni travels **4.15 m in 8 s**. The operator picks a point on the floor plan for Beni to watch while it rounds the bend. The route and the gaze are separate edits.
-
-<p align="center"><a href="assets/beni-blocking.png"><img width="49%" src="assets/beni-blocking.png" alt="Beni’s curved entrance with a waypoint, control handles and a speed graph"></a> <a href="assets/beni-gaze.png"><img width="49%" src="assets/beni-gaze.png" alt="Look at point selected on Beni’s pan track, separate from travel and crouch"></a></p>
-
-[Route and speed curve](assets/beni-blocking.png) · [Look at point](assets/beni-gaze.png)
-
-## Crossing Light
-
-**What if the director asks for a slower entrance?** In this earlier rehearsal, Beni crosses a 6 × 4 m stage along a 4.89 m path. The tilt should start two seconds after GO. The eyes should change colour at a particular spot on the floor.
-
-<p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/crossing-light.mp4">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/stage-preview.png">
-      <img width="100%" src="assets/rehearsal.gif" alt="Earlier Crossing Light rehearsal with Beni following a route across the stage">
-    </picture>
-  </a>
-</p>
-
-**[▶ Play · 24 s][crossing-light]** · [Studio](assets/studio.png) · [Route](assets/route-editor.png) · [Stage](assets/stage-preview.png) · [MP4](assets/crossing-light.mp4)
-
-| Travel | Tilt | LED mark | LED time |
-| --- | ---: | ---: | ---: |
-| [10 s](assets/eye-led.png) | 2.00 s | 2.50 m | 5.07 s |
-| [15 s](assets/slower-entrance.png) | 2.00 s | 2.50 m | 7.61 s |
-
-The tilt keeps its beat. The editor shifts the light change by **2.54 seconds** to keep it on the same mark.
+**[▶ Follow the handoff · 14 s](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/call.mp4)**　[Operator’s cue sheet, Pilot and OSC](REHEARSAL.md#calling-the-show)
 
 ---
 
-**Project status**　FinndlStudio is developing this independent application in Python and PySide6. The films show planned motion. Physical tests with Beni are ongoing, and timing and stopping accuracy vary. MicroDuck’s performance here is simulated. This public repository contains documentation and media. The implementation is private.
+**[Explore all nine short films and the rehearsal notes →](REHEARSAL.md)**
 
-**Model credits**　Beni is adapted from [Open-Beni](CREDITS.md#beni). MicroDuck uses simplified original meshes © [Pollen Robotics](https://github.com/pollen-robotics/microduck_rl). Media showing MicroDuck are shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). [Credits and changes](CREDITS.md)
+FinndlStudio is developing the app in Python and PySide6. **Beni is in physical trials.** Travel, stopping and timing accuracy vary. **MicroDuck is shown in simulation.** This repository contains the showcase and media. The source and installers are private.
 
-[first-light]: https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/first-light.mp4
-[night-call]: https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/night-call.mp4
-[in-the-round]: https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/in-the-round.mp4
-[crossing-light]: https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/crossing-light.mp4
-[entrance-arc]: https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/entrance-arc.mp4
-[beni-motion]: https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/beni-motion.mp4
-[timeline]: https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/timeline.mp4
-[call]: https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@d1f6b4460f0db778a6278fd2ef5fc0d1fd948900/assets/call.mp4
+Beni uses [Open-Beni](CREDITS.md#beni). MicroDuck uses meshes © Pollen Robotics. Media featuring MicroDuck are [CC BY-NC-SA 4.0](CREDITS.md#microduck). [Credits and adaptations](CREDITS.md) · [한국어](README.ko.md)
