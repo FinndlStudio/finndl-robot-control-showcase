@@ -1,75 +1,105 @@
-# FINNDL Robot Control
+<p align="center"><img width="100%" src="assets/robotics-facility.png" alt="FINNDL Robotics Facility — Beni and MicroDuck under stage lights"></p>
 
-**A cue editor and rehearsal workspace for robots in live theatre and interactive media art.**
+<p align="center"><a href="README.ko.md">한국어</a> · <a href="#3d-audition">3D Audition</a> · <a href="#microduck">MicroDuck</a> · <a href="#beni">Beni</a></p>
 
-Imagine an entrance. A performer leaves the stage. On the stage manager’s GO, Beni crosses into a pool of light. The tilt should start two seconds after GO, but the eye lights should change at a particular point on the floor. What happens if the director asks for a slower entrance?
+**FINNDL Robotics Facility** is a desktop cue editor for live theatre and interactive media art. Draw an entrance, give a robot a line, then run the scene from the audience’s point of view.
 
-FINNDL Robot Control lets the operator put those two instructions on different scales, one in seconds and one in metres along a planned route. The editor recalculates where the distance cue falls on the timeline when the timing changes.
+The films below show offline rehearsals in the development build. Each action belongs to one robot. Linked actions let two robots share the stage.
 
-[![Crossing Light in the application’s 3D rehearsal view, with the audience at the bottom of the stage](assets/rehearsal.gif)](assets/crossing-light.mp4)
+## 3D Audition
 
-**[Watch the 24-second screen recording](assets/crossing-light.mp4)** · [Studio](assets/studio.png) · [Eye lights](assets/eye-led.png) · [Route editor](assets/route-editor.png) · [3D stage](assets/stage-preview.png)
+**First Light** / Beni dips, looks up and changes the colour of its eyes. MicroDuck tilts its head and answers with a flick of its beak.
 
-*Crossing Light* is a short example created in the development build. The title bar shows the application name, **FINNDL Robotics Facility**. The recording shows the actual desktop interface running an offline rehearsal. All movement in it is simulated.
+<p align="center">
+  <a href="https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@c4bf88b8a3b4be9207dbb34573e09ccd987593bb/assets/first-light.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/3d-audition.png">
+      <img width="100%" src="assets/first-light.webp" alt="Two cues run together in the 3D Audition window, with Beni on the left and MicroDuck on the right">
+    </picture>
+  </a>
+</p>
 
-## Inside one entrance
+**[▶ Play · 18 s][first-light]** · [Stage still](assets/3d-audition.png) · [MP4](assets/first-light.mp4)
 
-The first cue, *Entrance arc*, covers 4.89 m in 10 seconds on a 6 × 4 m stage. The recording follows this cue from the running order to the audience view.
+<p align="center"><a href="assets/beni.png"><img width="49%" src="assets/beni.png" alt="Cue 01, First Light — Beni turning its head with violet eye lights"></a> <a href="assets/microduck.png"><img width="49%" src="assets/microduck.png" alt="Cue 02, The Answer — MicroDuck tilting its head with its beak open"></a></p>
 
-| In the video | What to look for |
-| --- | --- |
-| 00:00 | The selected track shows a tilt of 15° starting at 2.00 s and lasting 3.00 s. |
-| 00:03 | The eye pattern is attached to the 2.50 m mark. The current speed curve places it at 5.07 s. A 1.60 s cycle repeats twice in the 3.20 s clip. |
-| 00:05 | The 2D editor shows a straight segment, a waypoint and a curved approach. The playhead advances alongside the position and heading readouts. |
-| 00:12 | The same entrance plays in 3D. Watch the tilt and eye state in the left panel as the robot crosses the stage. |
+The film plays the same six seconds three ways. At **0:00** follow Beni, at **0:06** watch MicroDuck, and at **0:12** see both cues together. Opening 3D Audition changes **GO** to **AUDITION**, so the operator can rehearse the next cue without sending it to a robot.
 
-![Studio with three cues, a floor plan and separate tracks for movement, tilt and eye lights](assets/studio.png)
+## MicroDuck
 
-### What changes when the entrance slows down?
+**Night Call** / Thirteen chirps in eight seconds. How wide should the beak open on the quietest one?
 
-Changing only the travel time in the editor produced the following result. The tilt stayed on its beat. The eye lights stayed on their mark along the curve.
+<p align="center">
+  <a href="https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@c4bf88b8a3b4be9207dbb34573e09ccd987593bb/assets/night-call.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/beak.png">
+      <img width="100%" src="assets/night-call.gif" alt="MicroDuck’s beak opens as the playhead crosses the purple waveform and green motion curve">
+    </picture>
+  </a>
+</p>
 
-| Captured setting | Tilt starts | Eye light mark | Calculated light start |
+**[▶ Play with sound · 8 s][night-call]** · [Beak Editor](assets/beak.png) · [MP4](assets/night-call.mp4)
+
+The purple waveform is the sound. The green line controls the beak. In this take, the operator placed the points by hand. At **4.27 s** the beak opens to **96%**. The editor can also generate a first pass from the waveform and protect hand-placed points.
+
+<p align="center"><a href="assets/microduck-timeline.png"><img width="49%" src="assets/microduck-timeline.png" alt="Night Call in the cue list with five tracks for audio, beak, tilt, pan and head roll"></a> <a href="assets/head-pitch.png"><img width="49%" src="assets/head-pitch.png" alt="MicroDuck head pitch keyframes in the motion editor"></a></p>
+
+[Five-track timeline](assets/microduck-timeline.png) · [Head pitch editor](assets/head-pitch.png)
+
+A small nod can follow the last chirp. Give the tilt its own timing while the audio, beak, pan and head roll keep theirs.
+
+## Beni
+
+**In the Round** / The camera circles Beni as it lowers its body and rises again. Watch the shoulder fold above the wheel, then follow the slim link down to the hub.
+
+<p align="center">
+  <a href="https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@c4bf88b8a3b4be9207dbb34573e09ccd987593bb/assets/in-the-round.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/beni-front.png">
+      <img width="100%" src="assets/in-the-round.webp" alt="A full orbit in Beni’s 3D Audition view, showing the articulated legs, wheels and rear battery">
+    </picture>
+  </a>
+</p>
+
+**[▶ Play · 12 s][in-the-round]** · [Front](assets/beni-front.png) · [Side](assets/beni-side.png) · [Rear](assets/beni-rear.png) · [MP4](assets/in-the-round.mp4)
+
+### Where should Beni look?
+
+In this entrance, Beni travels **4.15 m in 8 s**. The operator picks a point on the floor plan for Beni to watch while it rounds the bend. The route and the gaze are separate edits.
+
+<p align="center"><a href="assets/beni-blocking.png"><img width="49%" src="assets/beni-blocking.png" alt="Beni’s curved entrance with a waypoint, control handles and a speed graph"></a> <a href="assets/beni-gaze.png"><img width="49%" src="assets/beni-gaze.png" alt="Look at point selected on Beni’s pan track, separate from travel and crouch"></a></p>
+
+[Route and speed curve](assets/beni-blocking.png) · [Look at point](assets/beni-gaze.png)
+
+## Crossing Light
+
+**What if the director asks for a slower entrance?** In this earlier rehearsal, Beni crosses a 6 × 4 m stage along a 4.89 m path. The tilt should start two seconds after GO. The eyes should change colour at a particular spot on the floor.
+
+<p align="center">
+  <a href="https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@c4bf88b8a3b4be9207dbb34573e09ccd987593bb/assets/crossing-light.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/stage-preview.png">
+      <img width="100%" src="assets/rehearsal.gif" alt="Earlier Crossing Light rehearsal with Beni following a route across the stage">
+    </picture>
+  </a>
+</p>
+
+**[▶ Play · 24 s][crossing-light]** · [Studio](assets/studio.png) · [Route](assets/route-editor.png) · [Stage](assets/stage-preview.png) · [MP4](assets/crossing-light.mp4)
+
+| Travel | Tilt | LED mark | LED time |
 | --- | ---: | ---: | ---: |
-| [Original entrance](assets/eye-led.png) · 10 s | 2.00 s | 2.50 m | 5.07 s |
-| [Slower entrance](assets/slower-entrance.png) · 15 s | 2.00 s | 2.50 m | 7.61 s |
+| [10 s](assets/eye-led.png) | 2.00 s | 2.50 m | 5.07 s |
+| [15 s](assets/slower-entrance.png) | 2.00 s | 2.50 m | 7.61 s |
 
-These are values from the route planner. Physical positioning accuracy requires a separate test.
+The tilt keeps its beat. The editor shifts the light change by **2.54 seconds** to keep it on the same mark.
 
-## What the software does today
+---
 
-- **Cue authoring.** Build a running order, assign cues to robots, group actions, choose manual GO or automatic follow, and reuse motions from a library.
-- **Blocking.** Draw straight and Bézier paths, edit waypoints, set forward or reverse travel and shape the speed curve. Changing the facing after arrival creates a separate body turn.
-- **Rehearsal.** Scrub between the timeline, floor plan and 3D stage. Compare a plan with recorded position samples when available. The viewer distinguishes relative motion from positions referenced to the stage.
-- **Operation.** Use a separate Pilot window for manual control. Local timing previews block live GO commands. The operator can review connection status and export a selected interval of diagnostic history.
+**Project status**　FinndlStudio is developing this independent application in Python and PySide6. The films show planned motion. Physical tests with Beni are ongoing, and timing and stopping accuracy vary. MicroDuck’s performance here is simulated. This public repository contains documentation and media. The implementation is private.
 
-![The 2D route editor shows a selected waypoint, arrival heading and speed curve](assets/route-editor.png)
+**Model credits**　Beni is adapted from [Open-Beni](CREDITS.md#beni). MicroDuck uses modified models © [Pollen Robotics](https://github.com/pollen-robotics/microduck_rl). Media showing MicroDuck are shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). [Credits and changes](CREDITS.md)
 
-The desktop application uses **Python and PySide6 (Qt Widgets)**. The cue editor and stage views share the same route and timing model. This keeps the operator’s edits visible in both views without a robot on the rehearsal floor.
-
-### Evidence and limits
-
-| Scope | Observed result |
-| --- | --- |
-| Desktop builds | Packaged applications launched on Windows x64 and Intel macOS. Automated checks exercised editing, dialogs, playback and simulated device sessions. |
-| Earlier physical tests | An earlier Windows Pilot build displayed a live Beni camera feed and battery status. These observations are separate from the recorded rehearsal. |
-| Timing | Some timed motion tests missed their endpoint in simulation. Physical accuracy and repeatability across performances remain open engineering questions. |
-
-## Where this fits
-
-**Live theatre.** The operator can rehearse an entrance against a fixed lighting cue, then leave the next GO to a stage manager listening for an actor’s final line. Direction, pace and facing can be revised during a blocking session.
-
-**Interactive media art.** A planned installation would let a visitor’s movement trigger a prepared cue through an external media system. The artist could design the robot’s response in the same timeline used for a stage performance. The installation is a proposed use case.
-
-## Next steps with the official Beni SDK
-
-FinndlStudio has applied to the **Mondo Robotics Beni SDK beta program**. This independent project is in development. Official SDK access is pending.
-
-If accepted, I plan to work through four engineering milestones.
-
-1. Map the editor’s movement, pose and lighting controls to documented SDK capabilities. Show operators which functions their device supports.
-2. Test short cues on a physical Beni and measure start latency, endpoint error and repeatability over multiple takes.
-3. Verify interruption, stop, reconnection and command rejection behavior. Surface the reasons the SDK reports and distinguish them from a timeout.
-4. Rehearse a complete entrance with a stage operator, then test externally triggered cues in a controlled installation.
-
-This repository contains documentation and demonstration media only. The implementation remains private.
+[first-light]: https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@c4bf88b8a3b4be9207dbb34573e09ccd987593bb/assets/first-light.mp4
+[night-call]: https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@c4bf88b8a3b4be9207dbb34573e09ccd987593bb/assets/night-call.mp4
+[in-the-round]: https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@c4bf88b8a3b4be9207dbb34573e09ccd987593bb/assets/in-the-round.mp4
+[crossing-light]: https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@c4bf88b8a3b4be9207dbb34573e09ccd987593bb/assets/crossing-light.mp4
