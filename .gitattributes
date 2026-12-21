@@ -1,0 +1,5 @@
+# Keep the earlier tutorial footage in Git and omit it from current showcase ZIP downloads.
+assets/reel-ko.mp4 export-ignore
+assets/reel-en.mp4 export-ignore
+assets/ko/cover.png export-ignore
+assets/en/cover.png export-ignore
