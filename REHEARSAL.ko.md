@@ -2,10 +2,6 @@
 
 # 리허설 노트
 
-**[▶ 첫 동선부터 GO까지 · 1분 12초](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/reel-ko.mp4)**　[MP4](assets/reel-ko.mp4)
-
-10초에 곡선을 바꾸고, 26초에 눈 조명의 시작 시각을 비교합니다. 44초에는 부리와 울음소리를 맞추고, 1분부터 큐가 넘어가는 순서를 확인합니다. 소개 영상에 담긴 여러 연습 장면을 아래에서 한 편씩 볼 수 있습니다.
-
 ## 시연 영상 9편
 
 | 영상 재생 | 살펴볼 장면 | 파일 |

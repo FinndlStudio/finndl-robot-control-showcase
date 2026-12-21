@@ -2,10 +2,6 @@
 
 # Rehearsal notes
 
-**[▶ From the first mark to GO · 1:12](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/reel-en.mp4)**　[MP4](assets/reel-en.mp4)
-
-At 0:10 the path changes, at 0:26 the eye cue moves, at 0:44 the beak follows the sound, and at 1:00 the operator checks the running order. The film cuts between different exercises. Each short below shows one exercise at its own pace.
-
 ## Nine short films
 
 | Play | Watch for | File |

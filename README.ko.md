@@ -1,12 +1,8 @@
 [English](README.md) · [타이밍](#동선과-타이밍) · [리허설](#리허설) · [영상 9편](REHEARSAL.ko.md)
 
-[![FINNDL 로보틱스 퍼실리티. 베니와 마이크로덕 아래에 다섯 트랙이 보입니다. 72초 소개 영상 재생](assets/ko/cover.png)](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/reel-ko.mp4)
+# FINNDL 로보틱스 퍼실리티
 
 **FINNDL 로보틱스 퍼실리티**는 로봇 공연을 만드는 데스크톱 큐 편집기입니다. 무대에 동선을 그리고, 소리에 맞춰 몸짓을 편집하고, GO를 누르기 전에 두 로봇의 호흡을 3D로 확인합니다.
-
-**[▶ 소개 영상 · 한국어 자막 · 1분 12초](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/reel-ko.mp4)**　[MP4](assets/reel-ko.mp4)
-
-44초부터 ‘밤의 부름’이 나옵니다. 울음에 맞춰 직접 편집한 부리를 보세요. 모든 장면은 기체 연결 없이 시연했습니다.
 
 ## 동선과 타이밍
 

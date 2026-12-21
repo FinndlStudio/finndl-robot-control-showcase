@@ -1,10 +1,8 @@
 [한국어](README.ko.md) · [Timing](#on-the-mark) · [Rehearsal](#in-rehearsal) · [All films](REHEARSAL.md)
 
-[![FINNDL Robotics Facility. Beni and MicroDuck above the five-track editor. Play the 72-second film.](assets/en/cover.png)](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/reel-en.mp4)
+# FINNDL Robotics Facility
 
 **FINNDL Robotics Facility** is a desktop cue editor for live robot performance. Draw a path across a stage, time a gesture to a sound and rehearse two robots together before calling GO.
-
-**[▶ Watch the film · 1:12](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/reel-en.mp4)**　[MP4](assets/reel-en.mp4) · Sound on for the hand-keyed *Night Call* at 0:44. The footage shows offline rehearsal in the app.
 
 ## On the mark
 
