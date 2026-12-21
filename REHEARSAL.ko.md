@@ -1,6 +1,18 @@
-[← 소개](README.ko.md) · [English](REHEARSAL.md) · [공연 진행](#공연-진행)
+[← 소개](README.ko.md) · [English](REHEARSAL.md) · [시연 영상 9편](#시연-영상-9편) · [공연 진행](#공연-진행)
 
 # 리허설 노트
+
+## 큐 편집부터 무대 리허설까지
+
+[![한국어 소개 영상 재생. 큐 편집부터 베니와 마이크로덕의 3D 리허설까지.](assets/ko/facility-wide-r04.jpg)](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@1af11cc2b696f0c3fc3389ced6228379a3adae76/assets/facility-wide-r04-ko.mp4)
+
+**[▶ 한국어 소개 영상 · 1분 18초](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@1af11cc2b696f0c3fc3389ced6228379a3adae76/assets/facility-wide-r04-ko.mp4)**　[GitHub에서 MP4 열기](assets/facility-wide-r04-ko.mp4)
+
+- **6초**에 베니의 동선을 그립니다. **12초**부터 이동 시간을 정하고 가속도 곡선을 다듬습니다.
+- **22초**에 타임라인에서 고개를 돌리는 동작을 끌어 이동 구간에 겹칩니다. **27초**부터 두 눈의 LED 색상을 주황색으로 바꿉니다.
+- **32초**에 “Hi, I’m Beni.”를 입력해 음성을 만듭니다. **39초**부터 파형을 보며 마이크로덕의 부리 곡선을 다듬습니다.
+- **47초**에 대기 중인 큐를 확인합니다. **52초**에 GO를 누르면 ‘다가가다’와 ‘대답하다’가 함께 시작됩니다. 타임라인과 가상 무대의 움직임을 비교해 보세요.
+- **1분 2초**에 다음 두 큐로 넘어갑니다. 베니가 한 번 뛰어오른 뒤 두 로봇이 함께 인사합니다.
 
 ## 시연 영상 9편
 
@@ -16,7 +28,7 @@
 | [한 바퀴](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/in-the-round.mp4) | 베니의 어깨와 관절 | [0:12](assets/in-the-round.mp4) |
 | [다음 큐](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@f54e9fec037626be331bde648ad4ab3fcb8924d6/assets/call.mp4) | 두 큐의 겹침과 수동 GO | [0:14](assets/call.mp4) |
 
-제목을 누르면 영상이 재생되고, 파일 링크를 누르면 GitHub의 MP4 파일이 열립니다. 짧은 영상은 영문 앱 화면입니다. *부리 초안*와 *밤의 부름*에는 직접 합성한 울음소리가 들어 있습니다. 나머지 7편은 무음입니다.
+제목을 누르면 영상이 재생되고, 파일 링크를 누르면 GitHub의 MP4 파일이 열립니다. 아홉 편 모두 영어로 설정한 앱에서 촬영했습니다. *부리 초안*과 *밤의 부름*에는 직접 합성한 울음소리가 들어 있습니다. 나머지 7편은 무음입니다.
 
 ## 동선과 시선
 
@@ -90,6 +102,6 @@
 
 ---
 
-**확인 범위**　모든 장면은 데스크톱 앱에서 예제 큐를 오프라인으로 실행해 촬영했습니다. 베니는 실물 시험을 진행 중이며 마이크로덕의 동작과 음향 타이밍은 소프트웨어에서만 확인했습니다. 앱 소스와 설치 파일은 비공개입니다.
+**확인 범위**　예제 큐는 오프라인으로 실행했습니다. 소개 영상에는 앱 화면과 3D 합성 무대가 함께 나옵니다. 베니는 실물 시험을 진행 중이며 마이크로덕의 동작과 음향 타이밍은 소프트웨어에서만 확인했습니다. 앱 소스와 설치 파일은 비공개입니다.
 
 [소개로 돌아가기](README.ko.md) · [모델 출처와 이용 조건](CREDITS.md) · [English](REHEARSAL.md)

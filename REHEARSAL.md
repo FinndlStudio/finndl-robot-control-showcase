@@ -1,6 +1,18 @@
-[← Showcase](README.md) · [한국어](REHEARSAL.ko.md) · [Calling the show](#calling-the-show)
+[← Showcase](README.md) · [한국어](REHEARSAL.ko.md) · [Nine shorts](#nine-short-films) · [Calling the show](#calling-the-show)
 
 # Rehearsal notes
+
+## From the editor to the stage
+
+[![Play the English film. Follow Beni and MicroDuck from the cue editor to a 3D rehearsal.](assets/en/facility-wide-r04.jpg)](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@1af11cc2b696f0c3fc3389ced6228379a3adae76/assets/facility-wide-r04-en.mp4)
+
+**[▶ Watch in English · 1:18](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@1af11cc2b696f0c3fc3389ced6228379a3adae76/assets/facility-wide-r04-en.mp4)**　[MP4 on GitHub](assets/facility-wide-r04-en.mp4)
+
+- **0:06** Draw Beni’s path. At **0:12**, set the travel time and adjust the acceleration curve.
+- **0:22** Drag the head turn to overlap the move. At **0:27**, set both eyes to orange.
+- **0:32** Type “Hi, I’m Beni.” in the speech editor and generate the voice clip. At **0:39**, edit MicroDuck’s beak curve against the waveform.
+- **0:47** Check the standby cue. At **0:52**, GO starts *Approach* and *Reply* together. Watch the timeline alongside the simulated stage.
+- **1:02** The next pair of cues takes over. Beni jumps once, then both performers bow.
 
 ## Nine short films
 
@@ -88,6 +100,6 @@ The floating window identifies the selection and running actions. Pin it over th
 
 ---
 
-**Scope**　These are desktop captures of offline sample cues. Beni is in physical testing. MicroDuck’s motion and sound timing have only been rehearsed in software here. The app and installers are private.
+**Scope**　We rehearsed the sample cues offline. The film pairs desktop captures with a 3D stage composite. Beni is in physical testing. MicroDuck’s motion and sound timing have only been rehearsed in software here. The app and installers are private.
 
 [Back to the showcase](README.md) · [Model sources and media terms](CREDITS.md) · [한국어](REHEARSAL.ko.md)

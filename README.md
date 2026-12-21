@@ -2,7 +2,13 @@
 
 # FINNDL Robotics Facility
 
-**FINNDL Robotics Facility** is a desktop cue editor for live robot performance. Draw a path across a stage, time a gesture to a sound and rehearse two robots together before calling GO.
+FINNDL Robotics Facility is **show control software for robot performers**, in development at FINNDL ARTLAB. Build a scene one cue at a time, from Beni’s entrance and greeting to MicroDuck’s reply.
+
+[![Play the English film. Follow Beni and MicroDuck from the cue editor to a 3D rehearsal.](assets/en/facility-wide-r04.jpg)](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@1af11cc2b696f0c3fc3389ced6228379a3adae76/assets/facility-wide-r04-en.mp4)
+
+**[▶ Watch in English · 1:18](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@1af11cc2b696f0c3fc3389ced6228379a3adae76/assets/facility-wide-r04-en.mp4)**　[MP4 on GitHub](assets/facility-wide-r04-en.mp4)
+
+At **0:52**, a click on GO starts the scene. When the playhead reaches the speech waveform, Beni says hello on the virtual stage.
 
 ## On the mark
 

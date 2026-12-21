@@ -1,8 +1,14 @@
-[English](README.md) · [타이밍](#동선과-타이밍) · [리허설](#리허설) · [영상 9편](REHEARSAL.ko.md)
+[English](README.md) · [타이밍](#동선과-타이밍) · [리허설](#리허설) · [전체 영상](REHEARSAL.ko.md)
 
 # FINNDL 로보틱스 퍼실리티
 
-**FINNDL 로보틱스 퍼실리티**는 로봇 공연을 만드는 데스크톱 큐 편집기입니다. 무대에 동선을 그리고, 소리에 맞춰 몸짓을 편집하고, GO를 누르기 전에 두 로봇의 호흡을 3D로 확인합니다.
+FINNDL 로보틱스 퍼실리티는 핀들 아트랩이 개발 중인 **로봇 배우를 위한 공연 제어 소프트웨어**입니다. 베니가 무대를 가로질러 인사를 건네고 마이크로덕이 답하는 장면을 한 큐씩 만들어 봅니다.
+
+[![한국어 소개 영상 재생. 큐 편집부터 베니와 마이크로덕의 3D 리허설까지.](assets/ko/facility-wide-r04.jpg)](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@1af11cc2b696f0c3fc3389ced6228379a3adae76/assets/facility-wide-r04-ko.mp4)
+
+**[▶ 한국어 소개 영상 · 1분 18초](https://cdn.jsdelivr.net/gh/FinndlStudio/finndl-robot-control-showcase@1af11cc2b696f0c3fc3389ced6228379a3adae76/assets/facility-wide-r04-ko.mp4)**　[GitHub에서 MP4 열기](assets/facility-wide-r04-ko.mp4)
+
+**52초에** 메인 창에서 GO를 누릅니다. 타임라인의 재생선이 대사 파형에 닿는 순간, 가상 무대 위 베니의 인사말이 들립니다.
 
 ## 동선과 타이밍
 
